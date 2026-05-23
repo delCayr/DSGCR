@@ -1,7 +1,6 @@
 # DSGCR: Decomposed Spectral Geometry-Aware Cross-Modal Semantic Representation for 3D Visual Grounding
 
-:tada::tada::tada:
-This is a PyTorch implementation of DSGCR proposed by our paper ["Decomposed Spectral Geometry-Aware Cross-Modal Semantic Representation for 3D Visual Grounding"].**(ICML2026)**
+This is a PyTorch implementation of DSGCR.
 
 ## 0. Installation
 
