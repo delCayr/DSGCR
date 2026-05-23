@@ -127,9 +127,9 @@ ScanNetv2
 
 ## 3. Models
 
-|  Dataset/Model  | REC mAP@0.25 | REC mAP@0.5 | RES mIoU |
-| :-------------: | :----------: | :---------: | :------: |
-| ScanRefer/dsgcr |    58.48     |    46.97    |  45.68   |
+|  Dataset/Model  | REC mAP@0.25 | REC mAP@0.5 | RES mIoU | Model                                                        |
+| :-------------: | :----------: | :---------: | :------: | ------------------------------------------------------------ |
+| ScanRefer/dsgcr |    58.48     |    46.97    |  45.68   | [Google Drive](https://drive.google.com/drive/folders/1RIO6FVCpgG-zEdUZhRBf1tRQPVhP6B7V?usp=sharing) |
 
 ## 4. Training
 
