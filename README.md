@@ -6,8 +6,8 @@ This is a PyTorch implementation of DSGCR.
 
 - **(1)** Install environment:
   ```
-  conda create -n mcln python=3.7
-  conda activate mcln
+  conda create -n dsgcr python=3.7
+  conda activate dsgcr
   pip install torch==1.12.0+cu113 torchvision==0.13.0+cu113 torchaudio==0.12.0 --extra-index-url https://download.pytorch.org/whl/cu113
   pip install numpy ipython psutil traitlets transformers termcolor ipdb scipy tensorboardX h5py wandb plyfile tabulate einops
   ```
