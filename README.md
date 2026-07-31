@@ -178,3 +178,10 @@ This repository is built on reusing codes of [EDA](https://github.com/yanmin-wu/
 ## 7. Citation
 
 If you find our work useful in your research, please consider citing:
+```
+@inproceedings{hedsgcr,
+  title={DSGCR: Decomposed Spectral Geometry-Aware Cross-Modal Semantic Representation for 3D Visual Grounding},
+  author={He, Jing and Jiao, Licheng and Li, Lingling and Lu, Xiaoqiang and Liu, Xu and Ma, Wenping and Liu, Fang and Sun, Long},
+  booktitle={Forty-third International Conference on Machine Learning}
+}
+```
